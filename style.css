@@ -1,0 +1,42 @@
+@import "tailwindcss";
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.icon1{
+    transition: 0.2s;
+}
+.item1-page2:hover .icon1{
+    background: gold;
+    color:black ;
+    transition: 0.2s;
+}
+.item1-page2:hover .icon2{
+    background: #01ff01;
+    color:black ;
+    transition: 0.2s;
+}
+.item1-page2:hover .icon3{
+    background: #d001ff;
+    color:black ;
+    transition: 0.2s;
+}
+.fame-item1-page4{
+    visibility: hidden;
+    transition: 0.1s;
+}
+.item1-page4:hover .fame-item1-page4{
+    visibility: visible;
+    transition: 0.5s;
+}
+
+@media (max-width: 1279px){
+    .iocn-page1{ display: grid; grid-template-columns: auto 1fr; gap: 12px 10px; align-items: center; }
+    .iocn-page1 br{ display: none; }
+    .iocn-page1 i{ margin-left: 0; margin-top: 0; }
+    .iocn-page1 span{ margin-left: 10px; }
+    .item1-page4 .list-icon-item1-page9{ left: 50%; translate: -50% -50%; text-align: center; }
+    .parent-page3{ display: grid; grid-template-columns: 1fr 1fr; column-gap: 12px; }
+    .parent-page3 > .item1-page3{ width: auto; margin: 0 0 28px; }
+    .item1-page2:not(.item1-page4){ height: auto; padding: 0 22px 24px; }
+    .item1-page2:not(.item1-page4) .ml-8{ margin-left: 0; }
+}
